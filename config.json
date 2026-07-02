@@ -1,0 +1,10 @@
+{
+  "defaultProvider": "mistral",
+  "defaultModel": "mistral-small-latest",
+  "providerModels": [
+    ["mistral", "mistral-small-latest"],
+    ["groq", "llama-3.1-8b-instant"],
+    ["google_genai", "gemini-2.5-flash"],
+    ["cerebras", "gpt-oss-120b"]
+  ]
+}
